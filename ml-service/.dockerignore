@@ -1,0 +1,38 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution and packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Logs and scratch files
+*.log
+scratch/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+
+# Version control
+.git/
+.gitignore

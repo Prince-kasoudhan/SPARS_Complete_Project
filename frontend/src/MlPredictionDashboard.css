@@ -1,0 +1,246 @@
+.ml-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.ml-placement-section {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.ml-dashboard-header,
+.ml-panel-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.ml-dashboard-header h3,
+.ml-panel-heading h4 {
+  margin: 0;
+  color: var(--text-main);
+}
+
+.ml-dashboard-header p,
+.ml-panel-heading p {
+  margin: 6px 0 0;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.ml-eyebrow {
+  margin: 0 0 5px !important;
+  color: var(--primary) !important;
+  font-size: 11px !important;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.ml-status-pill {
+  border-radius: 999px;
+  padding: 7px 11px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.ml-status-pill.is-trained {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.ml-status-pill.is-untrained {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.ml-demo-notice,
+.ml-error {
+  border: 1px solid #f59e0b;
+  border-radius: 10px;
+  padding: 12px 14px;
+  background: #fffbeb;
+  color: #78350f;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.ml-error {
+  border-color: #ef4444;
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.ml-dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.ml-panel {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--bg-card);
+  box-shadow: var(--shadow-sm);
+}
+
+.ml-input-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 18px 0;
+}
+
+.ml-input-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--text-main);
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.ml-input-grid input {
+  width: 100%;
+  min-height: 42px;
+  box-sizing: border-box;
+  padding: 9px 11px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-card);
+  color: var(--text-main);
+}
+
+.ml-input-grid input:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 1px;
+}
+
+.ml-help-text,
+.ml-muted {
+  color: var(--text-muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.ml-model-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.ml-model-details div,
+.ml-metric-grid div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 11px;
+  border-radius: 8px;
+  background: var(--bg-main);
+}
+
+.ml-model-details dt,
+.ml-metric-grid span,
+.ml-result-label {
+  color: var(--text-muted);
+  font-size: 11px;
+}
+
+.ml-model-details dd {
+  margin: 0;
+  color: var(--text-main);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.ml-metrics-title {
+  margin: 0 0 8px;
+  color: var(--text-main);
+}
+
+.ml-metric-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.ml-metric-grid strong {
+  color: var(--text-main);
+  font-size: 18px;
+}
+
+.ml-empty-state {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 8px;
+  background: var(--bg-main);
+  color: var(--text-main);
+}
+
+.ml-empty-state p {
+  margin: 6px 0 0;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.ml-prediction-result {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 18px;
+  padding: 14px;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  color: var(--text-main);
+}
+
+.ml-prediction-result strong {
+  font-size: 20px;
+}
+
+.ml-prediction-result p {
+  margin: 3px 0;
+  font-size: 13px;
+}
+
+.ml-prediction-result small {
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.ml-prediction-result.risk-result {
+  border-color: #fca5a5;
+  background: #fef2f2;
+}
+
+.ml-prediction-result.not-risk-result {
+  border-color: #86efac;
+  background: #f0fdf4;
+}
+
+@media (max-width: 850px) {
+  .ml-dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .ml-dashboard-header,
+  .ml-panel-heading {
+    flex-direction: column;
+  }
+
+  .ml-input-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ml-model-details {
+    grid-template-columns: 1fr;
+  }
+}

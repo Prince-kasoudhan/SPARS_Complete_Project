@@ -1,0 +1,25 @@
+{
+  "status": "trained",
+  "model_name": "Random Forest Classifier",
+  "training_source": "student_dataset_10000_rows.csv",
+  "target": "placement_status",
+  "training_samples": 8000,
+  "test_samples": 2000,
+  "accuracy": 0.8975,
+  "precision": 0.6649,
+  "recall": 0.7599,
+  "trained_at": "2026-10-28T20:44:12.070678+00:00",
+  "notice": "The supplied dataset's placement labels are perfectly separated by exam_score, so exam_score is excluded to avoid target leakage. Holdout metrics may still reflect dataset-specific label construction and do not guarantee real placement outcomes.",
+  "feature_columns": [
+    "study_hours",
+    "attendance",
+    "sleep_hours",
+    "internet_usage",
+    "assignments_completed",
+    "previous_score"
+  ],
+  "label_mapping": {
+    "0": "PLACED",
+    "1": "NOT_PLACED"
+  }
+}

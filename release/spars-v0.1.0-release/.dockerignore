@@ -1,0 +1,27 @@
+# Version control
+.git/
+.gitignore
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and uploads
+backend/data/
+backend/uploads/
+uploads/
+*.mv.db
+*.trace.db
+
+# Build outputs
+backend/target/
+frontend/dist/
+frontend/node_modules/
+ml-service/.venv/
+ml-service/__pycache__/
+
+# Logs and scratch files
+*.log
+scratch/
+brain/

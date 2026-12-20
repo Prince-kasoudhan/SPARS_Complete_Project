@@ -1,0 +1,21 @@
+# ==============================================================================
+# SPARS Production Docker Compose Override: Direct Nginx TLS Termination
+# ==============================================================================
+# Usage:
+#   docker compose -f docker-compose.yml -f docker-compose.prod.ssl.yml up -d --build
+#
+# Requirements:
+#   1. Set SSL_CERT_PATH and SSL_KEY_PATH in .env (or supply via environment).
+#   2. Valid TLS certificate and private key must exist at the specified paths.
+#   3. Ports 80 (HTTP redirect) and 443 (HTTPS) must be accessible from host.
+# ==============================================================================
+
+services:
+  frontend:
+    ports:
+      - "${FRONTEND_PORT:-80}:80"
+      - "${FRONTEND_SSL_PORT:-443}:443"
+    volumes:
+      - ./frontend/nginx-ssl.conf:/etc/nginx/conf.d/default.conf:ro
+      - ${SSL_CERT_PATH:-./certs/spars.crt}:/etc/nginx/certs/spars.crt:ro
+      - ${SSL_KEY_PATH:-./certs/spars.key}:/etc/nginx/certs/spars.key:ro

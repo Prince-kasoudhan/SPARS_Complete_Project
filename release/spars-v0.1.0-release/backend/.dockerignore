@@ -1,0 +1,26 @@
+# Maven and build outputs
+target/
+*.jar
+*.war
+
+# IDE and Editor files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project/
+.classpath/
+
+# Local databases and file uploads
+data/
+uploads/
+*.mv.db
+*.trace.db
+
+# Logs and scratch files
+*.log
+scratch/
+
+# Version control
+.git/
+.gitignore
